@@ -1,21 +1,22 @@
-# I'm Jhoana Sophia Munar
+# Jhoana Sophia Munar
 
-IT student building small tools…
+IT Student · Web Design & Development
+
+## About me
+
+BS Information Technology student, passionate about software development, web design, and digital media. Experienced in C++ and HTML/CSS.
 
 ## Projects
 
-- **[StayGone](https://github.com/sopi22/StayGone)**: PowerShell script that keeps Windows bloatware (Xbox, Clipchamp) removed after updates.
-- **[RepoNudge](https://github.com/sopi22/RepoNudge)**: tells you when a GitHub repo needs attention: failing tests, unreleased work, open issues.
-- **[joplin-reading-copy](https://github.com/sopi22/joplin-reading-copy)**: shares a Joplin notebook as read-only PDFs through Proton Drive.
-- **[polygraph](https://github.com/sopi22/polygraph)**: checks AI model files in a sandbox: does the file do what its label says?
 - **[chronobot](https://github.com/sopi22/chronobot)**: Telegram reminder bot that asks when a time is unclear. Runs on Vercel.
-- **[caveat-keeper](https://github.com/sopi22/caveat-keeper)**: finds warnings that go missing from AI-written project notes.
-- **[phone-tryout](https://github.com/sopi22/phone-tryout)**: tests Android phone behaviour with adb instead of trusting what the phone reports.
+- **[StayGone](https://github.com/sopi22/StayGone)**: PowerShell script that keeps Windows bloatware (Xbox, Clipchamp) removed after updates.
+- **[joplin-reading-copy](https://github.com/sopi22/joplin-reading-copy)**: shares a Joplin notebook as read-only PDFs through Proton Drive.
+- **[My Links page](https://sopi22.github.io/card/)**: my links page for an NFC card, made with HTML and CSS.
 
 ## Tools
 
-Python · PowerShell · Linux / WSL · Git & GitHub Actions · Telegram bots · Android (adb)
+C++ · HTML/CSS · Python · PowerShell · Git & GitHub
 
 ## Contact
 
-[jhosophie@proton.me](mailto:jhosophie@proton.me) · issues on any repo · downloads: [sopi22.github.io](https://sopi22.github.io)
+[jhosophie@proton.me](mailto:jhosophie@proton.me) · [sopi22.github.io](https://sopi22.github.io)
