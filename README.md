@@ -4,7 +4,7 @@ IT Student · Web Design & Development
 
 ## About me
 
-BS Information Technology student, passionate about software development, web design, and digital media. Experienced in C++ and HTML/CSS.
+BS Information Technology student at Mapúa University, passionate about software development, web design, and digital media. Experienced in C++ and HTML/CSS.
 
 ## Projects
 
