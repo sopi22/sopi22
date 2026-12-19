@@ -1,21 +1,21 @@
 # Jhoana Sophia Munar
 
-IT Student · Web Design & Development
-
-## About me
-
-BS Information Technology student at Mapúa University, passionate about software development, web design, and digital media. Experienced in C++ and HTML/CSS.
+IT student at Mapúa University. I build small tools that do one job, and I write down what they do not do. Experienced in C++ and HTML/CSS.
 
 ## Projects
 
-- **[chronobot](https://github.com/sopi22/chronobot)**: Telegram reminder bot that asks when a time is unclear. Runs on Vercel.
-- **[StayGone](https://github.com/sopi22/StayGone)**: PowerShell script that keeps Windows bloatware (Xbox, Clipchamp) removed after updates.
-- **[joplin-reading-copy](https://github.com/sopi22/joplin-reading-copy)**: shares a Joplin notebook as read-only PDFs through Proton Drive.
-- **[My Links page](https://sopi22.github.io/card/)**: my links page for an NFC card, made with HTML and CSS.
+- **[chronobot](https://github.com/sopi22/chronobot)**: Telegram reminder bot. Parses times with fixed rules, no AI, and asks when a time is unclear. Python, tests run in CI on every push, runs on Vercel.
+- **[StayGone](https://github.com/sopi22/StayGone)**: keeps removed Windows bloatware removed after updates. PowerShell, no install, asks first if you want.
+- **[joplin-reading-copy](https://github.com/sopi22/joplin-reading-copy)**: shares one Joplin notebook as read-only PDFs through a shared folder. PowerShell, updates daily by Task Scheduler.
+- **[My Links page](https://sopi22.github.io/card/)**: HTML and CSS, for an NFC card.
+
+## How I work
+
+Tests before I call something done. A README that someone else can follow step by step. Limits written down, not hidden.
 
 ## Tools
 
-C++ · HTML/CSS · Python · PowerShell · Git & GitHub
+Python · PowerShell · HTML/CSS · C++ · Git, GitHub Actions
 
 ## Contact
 
