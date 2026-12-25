@@ -1,6 +1,6 @@
 # Jhoana Sophia Munar
 
-IT student at Mapúa University. I build small tools that do one job, and I write down what they do not do. Experienced in C++ and HTML/CSS.
+IT student. I build small tools that do one job, and I write down what they do not do. Experienced in C++ and HTML/CSS.
 
 ## Projects
 
@@ -19,4 +19,4 @@ Python · PowerShell · HTML/CSS · C++ · Git, GitHub Actions
 
 ## Contact
 
-[jhosophie@proton.me](mailto:jhosophie@proton.me) · [sopi22.github.io](https://sopi22.github.io)
+[sopi22.github.io](https://sopi22.github.io)
