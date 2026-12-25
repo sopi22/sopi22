@@ -19,4 +19,4 @@ Python · PowerShell · HTML/CSS · C++ · Git, GitHub Actions
 
 ## Contact
 
-[jhosophie@proton.me](mailto:jhosophie@proton.me) · [sopi22.github.io](https://sopi22.github.io)
+[sophiamunar316@gmail.com](mailto:sophiamunar316@gmail.com) · [sopi22.github.io](https://sopi22.github.io)
