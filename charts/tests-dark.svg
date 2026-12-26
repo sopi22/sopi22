@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 372" width="880" height="372" role="img" aria-label="Chart: the number of tests in my projects, from 60 in August 2026 to 1,688 on 26 December 2026">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#f0f6fc}.soft{fill:#9198a1}.num{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}</style>
+<text x="18" y="34" font-size="19" font-weight="600">Tests in my projects</text>
+<text x="18" y="56" font-size="12.5" class="soft">Counted from the git history, commit by commit. A test is added with every fault I fix.</text>
+<line x1="58" x2="612" y1="312.0" y2="312.0" stroke="#3d444d" stroke-width="1"/>
+<text x="48" y="316.0" font-size="11" text-anchor="end" class="soft num">0</text>
+<line x1="58" x2="612" y1="249.2" y2="249.2" stroke="#3d444d" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="48" y="253.2" font-size="11" text-anchor="end" class="soft num">500</text>
+<line x1="58" x2="612" y1="186.4" y2="186.4" stroke="#3d444d" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="48" y="190.4" font-size="11" text-anchor="end" class="soft num">1,000</text>
+<line x1="58" x2="612" y1="123.7" y2="123.7" stroke="#3d444d" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="48" y="127.7" font-size="11" text-anchor="end" class="soft num">1,500</text>
+<line x1="97.9" x2="97.9" y1="312" y2="317" stroke="#3d444d"/>
+<text x="101.9" y="331" font-size="11" class="soft">Sep</text>
+<line x1="230.8" x2="230.8" y1="312" y2="317" stroke="#3d444d"/>
+<text x="234.8" y="331" font-size="11" class="soft">Oct</text>
+<line x1="368.2" x2="368.2" y1="312" y2="317" stroke="#3d444d"/>
+<text x="372.2" y="331" font-size="11" class="soft">Nov</text>
+<line x1="501.2" x2="501.2" y1="312" y2="317" stroke="#3d444d"/>
+<text x="505.2" y="331" font-size="11" class="soft">Dec</text>
+<path d="M58.0,304.5H58.0V303.6H62.4V303.0H62.4V302.1H93.5V300.2H97.9V300.1H337.2V298.4H394.8V297.8H394.8V297.6H554.4V179.4H554.4V170.5H558.8V171.0H612.0V167.9H612.0V156.4H612.0V151.5H612.0V145.8H612.0V142.8H612.0V134.2H612.0V131.5H612.0V130.4H612.0V129.3H612.0V127.2H612.0V120.4H612.0V116.4H612.0V116.3H612.0V113.1H612.0V110.0H612.0V312H58.0Z" fill="#f778ba" opacity="0.13"/>
+<path d="M58.0,304.5H58.0V303.6H62.4V303.0H62.4V302.1H93.5V300.2H97.9V300.1H337.2V298.4H394.8V297.8H394.8V297.6H554.4V179.4H554.4V170.5H558.8V171.0H612.0V167.9H612.0V156.4H612.0V151.5H612.0V145.8H612.0V142.8H612.0V134.2H612.0V131.5H612.0V130.4H612.0V129.3H612.0V127.2H612.0V120.4H612.0V116.4H612.0V116.3H612.0V113.1H612.0V110.0H612.0" fill="none" stroke="#f778ba" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="58.0" cy="304.5" r="4.2" fill="#f778ba" stroke="#151b23" stroke-width="1.6"/>
+<text x="66.0" y="274.5" font-size="13" font-weight="600" text-anchor="start" class="num">60 tests</text>
+<text x="66.0" y="289.5" font-size="11" text-anchor="start" class="soft">23 Aug 2026</text>
+<circle cx="554.4" cy="170.5" r="4.2" fill="#f778ba" stroke="#151b23" stroke-width="1.6"/>
+<text x="544.4" y="164.5" font-size="13" font-weight="600" text-anchor="end" class="num">1,127</text>
+<text x="544.4" y="179.5" font-size="11" text-anchor="end" class="soft">13 Dec: it learned to read dates</text>
+<circle cx="612.0" cy="110.0" r="4.2" fill="#f778ba" stroke="#151b23" stroke-width="1.6"/>
+<text x="602.0" y="96.0" font-size="13" font-weight="600" text-anchor="end" class="num">1,609</text>
+<text x="602.0" y="111.0" font-size="11" text-anchor="end" class="soft">26 Dec 2026</text>
+<rect x="640" y="24" width="222" height="312" rx="10" fill="#151b23" stroke="#3d444d"/>
+<text x="658" y="64" font-size="30" font-weight="600" class="num">1,688</text>
+<text x="658" y="83" font-size="11.5" class="soft">tests, all run on every push</text>
+<line x1="658" x2="844" y1="96" y2="96" stroke="#3d444d"/>
+<text x="658" y="116" font-size="13.5" font-weight="600">chronobot</text>
+<text x="658" y="133" font-size="11" class="soft">Python · since Aug 2026</text>
+<text x="844" y="118" font-size="17" font-weight="600" text-anchor="end" class="num">1,609</text>
+<path d="M658.0,159.4H658.0V159.3H659.5V159.2H659.5V159.2H669.9V159.0H671.4V159.0H751.7V158.9H771.1V158.8H771.1V158.8H824.7V148.8H824.7V148.1H826.1V148.1H844.0V147.9H844.0V146.9H844.0V146.5H844.0V146.0H844.0V145.8H844.0V145.0H844.0V144.8H844.0V144.7H844.0V144.6H844.0V144.4H844.0V143.9H844.0V143.5H844.0V143.5H844.0V143.3H844.0V143.0H844.0" fill="none" stroke="#f778ba" stroke-width="1.5" opacity="0.85" stroke-linejoin="round"/>
+<line x1="658" x2="844" y1="174" y2="174" stroke="#3d444d"/>
+<text x="658" y="194" font-size="13.5" font-weight="600">StayGone</text>
+<text x="658" y="211" font-size="11" class="soft">PowerShell · since Oct 2026</text>
+<text x="844" y="196" font-size="17" font-weight="600" text-anchor="end" class="num">51</text>
+<path d="M760.7,230.0H760.7V229.0H760.7V224.0H844.0V223.7H844.0V221.0H844.0" fill="none" stroke="#f778ba" stroke-width="1.5" opacity="0.85" stroke-linejoin="round"/>
+<line x1="658" x2="844" y1="252" y2="252" stroke="#3d444d"/>
+<text x="658" y="272" font-size="13.5" font-weight="600">joplin-reading-copy</text>
+<text x="658" y="289" font-size="11" class="soft">PowerShell · since Nov 2026</text>
+<text x="844" y="274" font-size="17" font-weight="600" text-anchor="end" class="num">28</text>
+<path d="M771.1,303.9H771.1V302.6H844.0V299.0H844.0" fill="none" stroke="#f778ba" stroke-width="1.5" opacity="0.85" stroke-linejoin="round"/>
+<text x="18" y="360" font-size="10.5" class="soft">Counted by pytest and Pester at each commit on main. Drawn from charts/tests.json on 26 December 2026.</text>
+</svg>

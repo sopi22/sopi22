@@ -2,6 +2,9 @@
 
 IT student at Mapúa University. I build small tools that do one job, and I write down what they do not do. Experienced in C++ and HTML/CSS.
 
+![Chart: the number of tests in my projects, from 60 in August 2026 to 1,688 in December 2026](charts/tests-light.svg#gh-light-mode-only)
+![Chart: the number of tests in my projects, from 60 in August 2026 to 1,688 in December 2026](charts/tests-dark.svg#gh-dark-mode-only)
+
 ## Projects
 
 - **[chronobot](https://github.com/sopi22/chronobot)**: Telegram reminder bot. Parses times with fixed rules, no AI, and asks when a time is unclear. Python, tests run in CI on every push, runs on Vercel.
